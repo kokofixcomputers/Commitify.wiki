@@ -3,3 +3,4 @@ When running Commitify, you will see a list:
 Use arrow keys (up and down) to navigate. And enter key to select:
 
 ![Screen Recording 2024-11-29 at 10 43 03 AM](https://github.com/user-attachments/assets/9578eba7-4e8f-423e-94e4-b9b294d808a6)
+
